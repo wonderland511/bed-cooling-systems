@@ -189,7 +189,7 @@ footer li{margin:4px 0;word-break:break-word}
 .tr-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin:0 0 18px}
 .thumbs[hidden]{display:none}
 .badge.bronze{background:color-mix(in srgb,#d08a4f 20%,transparent);color:color-mix(in srgb,#d08a4f 75%,var(--text))}
-.heat .tile.no{border-color:color-mix(in srgb,var(--bad) 35%,transparent)}
+.heat > .tile:last-child:nth-child(odd){grid-column:1/-1}
 .tr-grid .price div{flex:1 1 90px;padding:10px 12px}
 .tr-grid .price b{font-size:19px}
 .tr-grid .price span{white-space:nowrap;font-size:12.5px}
@@ -265,10 +265,6 @@ footer li{margin:4px 0;word-break:break-word}
       <div class="chips"><span class="chip cool">❄️ от 13 °C</span><span class="chip warm">🔥 до 46 °C</span></div>
       <p>У каждого свой отдельный блок под кроватью, поэтому стороны полностью независимы: одна греет, другая охлаждает.</p>
       <p class="note">Работает и без интернета: температуру можно менять кнопками на самом блоке.</p>
-    </div>
-    <div class="tile no reveal d1">
-      <h3>❌ Navien OptiSleep — не подходит</h3>
-      <p>Режим общий для всей кровати: либо обе стороны охлаждаются (18–35 °C), либо обе греются (28–45 °C). Внутри режима каждый ставит свою цифру, но греть одну сторону, пока другая охлаждается, нельзя.</p>
     </div>
   </div>
 </section>
