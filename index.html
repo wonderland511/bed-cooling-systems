@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex">
 <meta name="googlebot" content="noindex, nofollow">
 <meta name="color-scheme" content="dark light">
-<title>Охлаждение кровати: две системы</title>
+<title>Своя температура с каждой стороны кровати</title>
 <style>
 :root{
   --bg:#0b0c0f; --bg2:#121419; --card:#16181e; --card2:#1c1f27; --line:rgba(255,255,255,.08);
@@ -162,8 +162,6 @@ footer li{margin:4px 0;word-break:break-word}
 .nodeliv li{margin:8px 0}
 .alert{background:color-mix(in srgb,var(--warn) 12%,var(--card));border:1px solid color-mix(in srgb,var(--warn) 35%,transparent);border-radius:20px;padding:16px 20px;margin-bottom:18px}
 .alert p{margin:0}
-.rio-grid{display:grid;grid-template-columns:1fr;gap:16px}
-@media (min-width:821px){.rio-grid .rcard{display:grid;grid-template-columns:1fr 1fr;align-items:stretch}.rio-grid .r-info{padding:18px 24px 24px}}
 .rcard{background:var(--card);border:1px solid var(--line);border-radius:24px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
 .rcard .gallery{padding:12px}
 .rcard .main-img{aspect-ratio:4/3;background:#fff}
@@ -187,13 +185,11 @@ footer li{margin:4px 0;word-break:break-word}
 .v.wide{grid-column:1/-1}
 .bad{color:var(--bad);font-weight:700}
 .p-body > .box:last-child:nth-child(odd){grid-column:1/-1}
-#couple{scroll-margin-top:76px}
-table.couple{font-size:14.5px}
-table.couple tbody th{width:19%;color:var(--text)}
-@media (max-width:640px){table.couple tbody th{width:auto;font-size:16px}}
 .sub-h{margin:30px 0 12px;font-size:24px;letter-spacing:-.015em;scroll-margin-top:76px}
 .tr-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin:0 0 18px}
 .thumbs[hidden]{display:none}
+.badge.bronze{background:color-mix(in srgb,#d08a4f 20%,transparent);color:color-mix(in srgb,#d08a4f 75%,var(--text))}
+.heat .tile.no{border-color:color-mix(in srgb,var(--bad) 35%,transparent)}
 .tr-grid .price div{flex:1 1 90px;padding:10px 12px}
 .tr-grid .price b{font-size:19px}
 .tr-grid .price span{white-space:nowrap;font-size:12.5px}
@@ -205,19 +201,19 @@ table.couple tbody th{width:19%;color:var(--text)}
 <header class="hero">
   <div class="wrap">
     <span class="eyebrow reveal">Сравнение · обновлено 25.12.2026</span>
-    <h1 class="reveal d1">Две системы<br>охлаждения кровати</h1>
-    <p class="lead reveal d2">Подобраны под ваши главные условия. Обе системы гоняют охлаждённую или подогретую воду через тонкий чехол на матрасе.</p>
+    <h1 class="reveal d1">Своя температура<br>с каждой стороны кровати</h1>
+    <p class="lead reveal d2">Три системы, где одна сторона кровати может греть, а другая в это же время охлаждать. Все они гоняют охлаждённую или подогретую воду через тонкий чехол на матрасе.</p>
     <ul class="conds reveal d3">
-      <li>🌡 У каждого своя температура</li>
+      <li>🌡 Одна сторона греет, другая охлаждает</li>
       <li>📦 Компактность</li>
       <li>❄️ Охлаждение ниже комнатной</li>
     </ul>
     <div class="jump reveal d3">
       <a class="btn" href="#eight">🥇 Eight Sleep Pod 6</a>
-      <a class="btn" href="#navien">🥈 Navien OptiSleep</a>
-      <a class="btn" href="#heat">🔥 А греть могут?</a>
-      <a class="btn" href="#rio">🛒 С доставкой в Рио</a>
-      <a class="btn full" href="#couple">🌡 Ему жарко, ей холодно: своя сторона у каждого</a>
+      <a class="btn" href="#orion">🥈 Orion</a>
+      <a class="btn" href="#chilipad">🥉 Chilipad 2.0</a>
+      <a class="btn" href="#heat">🔥 Греть и охлаждать</a>
+      <a class="btn full" href="#compare">📊 Сравнение всех трёх</a>
     </div>
   </div>
 </header>
@@ -225,15 +221,13 @@ table.couple tbody th{width:19%;color:var(--text)}
 <nav class="toc" aria-label="Разделы">
   <div class="wrap">
     <a href="#why">Почему водяная</a>
-    <a href="#heat">Нагрев</a>
+    <a href="#heat">Греть и охлаждать</a>
     <a href="#eight">Eight Sleep</a>
     <a href="#older">Pod 5 и Pod 4</a>
-    <a href="#navien">Navien</a>
+    <a href="#orion">Orion</a>
+    <a href="#chilipad">Chilipad</a>
     <a href="#compare">Сравнение</a>
     <a href="#rio">Доставка в Рио</a>
-    <a href="#couple">Для двоих</a>
-    <a href="#abroad">Другие страны</a>
-    <a href="#transformer">Трансформатор</a>
     <a href="#verdict">Вывод</a>
   </div>
 </nav>
@@ -245,26 +239,36 @@ table.couple tbody th{width:19%;color:var(--text)}
   <h2 class="reveal">Почему именно водяная система</h2>
   <div class="why">
     <div class="tile no reveal"><h3>❌ Воздушные (например, BedJet)</h3><p>Своего охлаждающего блока у них нет: вентилятор просто задувает под одеяло воздух из комнаты. Поэтому кровать не станет холоднее комнаты. Чтобы было прохладнее, всё равно нужно охлаждать саму комнату кондиционером.</p></div>
-    <div class="tile yes reveal d1"><h3>✅ Водяные (Eight Sleep, Navien)</h3><p>Хаб сам охлаждает воду и гоняет её через чехол на матрасе. Так кровать становится холоднее комнатной температуры без кондиционера, и у каждого своя температура.</p></div>
+    <div class="tile yes reveal d1"><h3>✅ Водяные (Eight Sleep, Orion, Chilipad)</h3><p>Блок сам охлаждает или греет воду и гоняет её через чехол на матрасе. Так кровать становится холоднее комнатной температуры без кондиционера, а каждая сторона получает свою температуру.</p></div>
   </div>
 </section>
 
 <!-- ============ HEAT ============ -->
 <section id="heat">
-  <h2 class="reveal">А греть они тоже могут?</h2>
-  <p class="lead reveal" style="margin:-6px 0 18px;text-align:left">Да, обе. По чехлу течёт та же вода, только хаб её не охлаждает, а подогревает. Разница в том, может ли один человек греться, пока другой охлаждается.</p>
+  <h2 class="reveal">Ему жарко, ей холодно: греть и охлаждать одновременно</h2>
+  <p class="lead reveal" style="margin:-6px 0 18px;text-align:left">Все три системы на странице умеют так: супругу охлаждать его сторону, а супруге в это же время греть свою. Каждая сторона работает отдельно.</p>
   <div class="heat">
     <div class="tile reveal">
-      <h3>Eight Sleep Pod 6</h3>
+      <h3>✅ Eight Sleep Pod 6</h3>
       <div class="chips"><span class="chip cool">❄️ от ~12 °C</span><span class="chip warm">🔥 до ~43 °C</span></div>
-      <p>Каждая сторона работает отдельно: одна может греть, а другая в это же время охлаждать. Кровать начинает охлаждаться или прогреваться за час до заданного времени сна, а ночью температура подстраивается сама.</p>
-      <p class="note">Без подписки Autopilot (первые 12 месяцев она обязательна) остаётся только ручная регулировка каждой стороны: расписания и автоподстройки уже нет.</p>
+      <p>Один хаб, две независимые стороны: одна может греть, пока другая охлаждает. Кровать начинает охлаждаться или прогреваться за час до сна, а ночью температура подстраивается сама.</p>
+      <p class="note">Без подписки Autopilot (первые 12 месяцев она обязательна) остаётся только ручная регулировка каждой стороны.</p>
     </div>
     <div class="tile reveal d1">
-      <h3>Navien OptiSleep All Season Pro</h3>
-      <div class="chips"><span class="chip cool">❄️ COOL+ 18–35 °C</span><span class="chip warm">🔥 WARM 28–45 °C</span></div>
-      <p>Режим включают вручную, и он общий для обеих сторон: либо обе стороны греют, либо обе охлаждают. В пределах режима каждый ставит свою температуру, например 30 и 34 °C в WARM.</p>
-      <p class="note">В приложении есть расписание по дням недели. Режим можно менять по сезону или когда захочется.</p>
+      <h3>✅ Orion Sleep System</h3>
+      <div class="chips"><span class="chip cool">❄️ от 10 °C</span><span class="chip warm">🔥 до 45 °C</span></div>
+      <p>Одна башня, две независимые зоны. Sleep Foundation проверяли: одну сторону можно охлаждать до 10 °C, пока другая греется до 45 °C.</p>
+      <p class="note">Температура и расписание для каждой стороны работают без подписки.</p>
+    </div>
+    <div class="tile reveal">
+      <h3>✅ Chilipad 2.0 (для двоих)</h3>
+      <div class="chips"><span class="chip cool">❄️ от 13 °C</span><span class="chip warm">🔥 до 46 °C</span></div>
+      <p>У каждого свой отдельный блок под кроватью, поэтому стороны полностью независимы: одна греет, другая охлаждает.</p>
+      <p class="note">Работает и без интернета: температуру можно менять кнопками на самом блоке.</p>
+    </div>
+    <div class="tile no reveal d1">
+      <h3>❌ Navien OptiSleep — не подходит</h3>
+      <p>Режим общий для всей кровати: либо обе стороны охлаждаются (18–35 °C), либо обе греются (28–45 °C). Внутри режима каждый ставит свою цифру, но греть одну сторону, пока другая охлаждается, нельзя.</p>
     </div>
   </div>
 </section>
@@ -338,7 +342,7 @@ table.couple tbody th{width:19%;color:var(--text)}
         <h3>Eight Sleep Pod 4</h3>
         <ul class="keys">
           <li><span class="ok">✓</span><span><b>Две зоны:</b> да, примерно 13–43 °C с каждой стороны. По охлаждению обозреватели не видят разницы с Pod 5.</span></li>
-          <li><span class="ok">✓</span><span><b>Питание:</b> 110–240 В, 50–60 Гц, 400 Вт (официальная инструкция). Работает и в Рио (127 В), и при 220–230 В, трансформатор не нужен.</span></li>
+          <li><span class="ok">✓</span><span><b>Питание:</b> 110–240 В, 50–60 Гц, 400 Вт (официальная инструкция). Подходит и для Рио (127 В).</span></li>
           <li><span class="ok">✓</span><span><b>Отзывы:</b> Tom's Guide в мае 2025 года называл его лучшей умной кроватью на рынке за прошедший год. WeTried.it после 730 с лишним ночей на Eight Sleep считает Pod 4 самой выгодной покупкой.</span></li>
           <li><span class="mid">~</span><span><b>Вышел</b> в мае 2024 года. Новых уже не продают, только б/у.</span></li>
         </ul>
@@ -376,7 +380,7 @@ table.couple tbody th{width:19%;color:var(--text)}
   <div class="tile reveal nodeliv">
     <h3>⚠️ Если брать б/у</h3>
     <ul>
-      <li><b>Гарантии не будет.</b> По инструкции Pod 4 гарантия действует только для первого покупателя. После перепродажи устройство идёт «как есть». Кроме того, гарантия действует только в странах, где Eight Sleep продаёт сам, а Бразилии, Грузии, Казахстана, Сербии и Турции среди них нет.</li>
+      <li><b>Гарантии не будет.</b> По инструкции Pod 4 гарантия действует только для первого покупателя. После перепродажи устройство идёт «как есть». Кроме того, гарантия действует только в странах, где Eight Sleep продаёт сам, а Бразилии среди них нет.</li>
       <li><b>Подписка всё равно нужна.</b> С февраля 2023 года большинство функций, включая трекинг сна и смену температуры за ночь, работают только по подписке (Википедия).</li>
       <li><b>Зависит от интернета.</b> 20.10.2025 из-за сбоя Amazon Web Services кровати Eight Sleep перегревались или не охлаждали. Обещанный после этого офлайн-режим к январю 2026 года так и не вышел. Это касается всех моделей.</li>
       <li><b>Где искать:</b> в поиске попадаются объявления на eBay и Craigslist в США. eBay блокирует автоматическую проверку, поэтому цены и доставку я не проверила. Pod 3 и более старые брать не стоит: по оценке WeTried.it, разница с Pod 4 огромная.</li>
@@ -384,59 +388,102 @@ table.couple tbody th{width:19%;color:var(--text)}
   </div>
 </section>
 
-<!-- ============ NAVIEN ============ -->
-<section id="navien">
+<!-- ============ ORION ============ -->
+<section id="orion">
 <article class="product reveal">
   <div class="p-top">
-    <div class="gallery" data-gallery="navien">
+    <div class="gallery" data-gallery="orion">
       <button class="main-img" type="button" aria-label="Увеличить фото">
-        <img src="img/navien-hub.jpg" alt="Хаб Navien OptiSleep SleepHub" width="1000" height="944">
+        <img src="img/orion-1.jpg" alt="Башня Orion и сложенный чехол" width="1000" height="626">
         <span class="zoom-hint">🔍 Увеличить</span>
       </button>
       <div class="thumbs">
-        <button type="button" aria-pressed="true" data-src="img/navien-hub.jpg" data-alt="Хаб Navien OptiSleep SleepHub"><img src="img/navien-hub.jpg" alt="" loading="lazy"></button>
-        <button type="button" aria-pressed="false" data-src="img/navien-bed.jpg" data-alt="Navien OptiSleep на кровати, хаб в ногах кровати"><img src="img/navien-bed.jpg" alt="" loading="lazy"></button>
+        <button type="button" aria-pressed="true" data-src="img/orion-1.jpg" data-alt="Башня Orion и сложенный чехол"><img src="img/orion-1.jpg" alt="" loading="lazy"></button>
+        <button type="button" aria-pressed="false" data-src="img/orion-2.jpg" data-alt="Башня Orion стоит рядом с кроватью"><img src="img/orion-2.jpg" alt="" loading="lazy"></button>
+        <button type="button" aria-pressed="false" data-src="img/orion-3.jpg" data-alt="Orion на кровати, башня сбоку"><img src="img/orion-3.jpg" alt="" loading="lazy"></button>
       </div>
-      <p class="credit">Фото: navienoptisleep.com</p>
+      <p class="credit">Фото: orionsleep.com</p>
     </div>
     <div class="p-info">
       <span class="badge silver">🥈 Без подписки и дешевле</span>
-      <h2>Navien OptiSleep All Season Pro</h2>
-      <p class="how">Хаб гоняет охлаждённую или подогретую воду через тонкий наматрасник. Две независимые зоны от одного хаба (в размерах queen и king; full — однозонный).</p>
+      <h2>Orion Sleep System</h2>
+      <p class="how">Башня рядом с кроватью охлаждает или греет воду и гоняет её через тонкий чехол на матрасе. Две независимые зоны: у каждого своя температура и своё расписание.</p>
       <ul class="keys">
-        <li><span class="ok">✓</span><span><b>Две зоны:</b> да.</span></li>
-        <li><span class="mid">~</span><span><b>Компактность:</b> средняя. Хаб около 31×20×33 см и 8 кг. Под кровать не убирается: его ставят в ногах кровати минимум в 30 см от стены и на одной высоте с наматрасником.</span></li>
-        <li><span class="ok">✓</span><span><b>Ниже комнаты:</b> да, минимум 18 °C, нагрев до 45 °C.</span></li>
+        <li><span class="ok">✓</span><span><b>Одна сторона греет, другая охлаждает:</b> да, от одной башни.</span></li>
+        <li><span class="mid">~</span><span><b>Компактность:</b> средняя. Башня высотой около 61 см и 23 см в диаметре, под кровать не убирается. Сверху плоская, её можно использовать как тумбочку.</span></li>
+        <li><span class="ok">✓</span><span><b>Ниже комнаты:</b> да, вода от 10 до 45 °C — самый широкий диапазон из трёх.</span></li>
       </ul>
       <div class="price">
-        <div><b>$1.500</b><span>Queen · по акции до 01.01.2027, обычная цена $1.999</span></div>
-        <div><b>$1.650</b><span>King · по акции до 01.01.2027, обычная цена $2.199</span></div>
+        <div><b>$2.395</b><span>Queen · сейчас со скидкой $2.195</span></div>
+        <div><b>$2.595</b><span>King · официальная цена в США</span></div>
       </div>
-      <p class="note">Цены с navienoptisleep.com на 25.12.2026 (скидка 25% до 1 января). На 01.10.2026 по осенней акции было $1.699 и $1.899.</p>
+      <p class="note">Подписка не нужна. Трекинг сна — по желанию, $250 в год. Цены с orionsleep.com на 25.12.2026.</p>
+    </div>
+  </div>
+  <div class="p-body">
+    <div class="box plus"><h3>Плюсы</h3><ul>
+      <li>Без подписки: температура, расписания и автовключение работают сразу.</li>
+      <li>Самый широкий диапазон: от 10 до 45 °C.</li>
+      <li>Дешевле Eight Sleep: queen $2.395 против $2.899.</li>
+      <li>Воду доливать всего раз-два в год.</li>
+      <li>Гарантия 2 года, 30 ночей на возврат.</li>
+    </ul></div>
+    <div class="box minus"><h3>Минусы</h3><ul>
+      <li>Башня стоит на виду рядом с кроватью.</li>
+      <li>Слышен низкий гул (Tom's Guide). Тихий режим есть, но с ним температура меняется медленнее.</li>
+      <li>Модель новая: вышла в начале 2026 года, долгой истории надёжности нет.</li>
+      <li>Продаётся только в США, доставка только по 48 штатам.</li>
+      <li>Напряжение не указано, только «стандартная розетка» (США).</li>
+    </ul></div>
+  </div>
+</article>
+</section>
+
+<!-- ============ CHILIPAD ============ -->
+<section id="chilipad">
+<article class="product reveal">
+  <div class="p-top">
+    <div class="gallery" data-gallery="chilipad">
+      <button class="main-img" type="button" aria-label="Увеличить фото">
+        <img src="img/chilipad-1.jpg" alt="Chilipad 2.0 для двоих: одна сторона охлаждает до 67 °F, другая греет до 85 °F, у каждой свой блок" width="1000" height="800">
+        <span class="zoom-hint">🔍 Увеличить</span>
+      </button>
+      <div class="thumbs">
+        <button type="button" aria-pressed="true" data-src="img/chilipad-1.jpg" data-alt="Chilipad 2.0 для двоих: одна сторона охлаждает до 67 °F, другая греет до 85 °F, у каждой свой блок"><img src="img/chilipad-1.jpg" alt="" loading="lazy"></button>
+        <button type="button" aria-pressed="false" data-src="img/chilipad-2.jpg" data-alt="Блок Chilipad 2.0 под кроватью"><img src="img/chilipad-2.jpg" alt="" loading="lazy"></button>
+      </div>
+      <p class="credit">Фото: sleep.me</p>
+    </div>
+    <div class="p-info">
+      <span class="badge bronze">🥉 Работает без интернета</span>
+      <h2>Chilipad 2.0 (для двоих)</h2>
+      <p class="how">У каждого свой блок (док): он охлаждает или греет воду для своей половины чехла. Половины работают отдельно, одна может греть, пока другая охлаждает.</p>
+      <ul class="keys">
+        <li><span class="ok">✓</span><span><b>Одна сторона греет, другая охлаждает:</b> да, у каждой стороны свой блок.</span></li>
+        <li><span class="mid">~</span><span><b>Компактность:</b> два блока по 38×30×16,5 см и около 6,4 кг. Ставятся под кровать (нужен зазор от 16,5 см) или рядом.</span></li>
+        <li><span class="ok">✓</span><span><b>Ниже комнаты:</b> да, от 13 до 46 °C.</span></li>
+      </ul>
+      <div class="price">
+        <div><b>$2.998</b><span>Queen для двоих · цена в США</span></div>
+        <div><b>$3.198</b><span>King для двоих · цена в США</span></div>
+      </div>
+      <p class="note">Подписка не нужна. Цены с sleep.me на 25.12.2026, сейчас там идёт праздничная скидка. Предыдущий Chilipad 1.0 распродают со скидкой 40%, но queen и king для двоих уже закончились.</p>
     </div>
   </div>
   <div class="p-body">
     <div class="box plus"><h3>Плюсы</h3><ul>
       <li>Без подписки.</li>
-      <li>Тихий: по отзывам покупателей, тише домашнего кондиционера.</li>
-      <li>Приложение с расписаниями и режимом Auto по фазам сна.</li>
-      <li>Встроенная УФ-очистка воды, автослив, два стираемых чехла (летний и зимний).</li>
-      <li>Гарантия 5 лет на наматрасник и 2 года на хаб, 30 ночей на возврат.</li>
-      <li>Заметно дешевле: queen $1.999, king $2.199, а по акции до 1 января — $1.500 и $1.650.</li>
+      <li>Работает без интернета, управлять можно кнопками на блоке. В комплекте пульт на тумбочку.</li>
+      <li>Питание 110–240 В, 50–60 Гц, подходит и для Рио (127 В).</li>
+      <li>Блоки помещаются под кровать.</li>
+      <li>Гарантия 2 года, 30 ночей на возврат.</li>
     </ul></div>
     <div class="box minus"><h3>Минусы</h3><ul>
-      <li>Хаб крупнее и стоит на виду.</li>
-      <li>Охлаждает слабее Eight Sleep (18 °C против примерно 12 °C).</li>
-      <li>Режим (охлаждение или нагрев) общий для обеих сторон: один не может греться, пока другой охлаждается.</li>
-      <li>Нет трекинга сна уровня Eight Sleep.</li>
-      <li>Модель вышла в июне 2026 года, долгосрочной статистики надёжности пока нет.</li>
-      <li>В Рио не доставляется, сервиса в Бразилии нет.</li>
-      <li>Питание только 120 В, а в Рио в розетках 127 В: стоит уточнить у Navien.</li>
-    </ul></div>
-    <div class="box"><h3>💧 Уход</h3><ul>
-      <li>Раз в месяц слить и залить свежую воду через автослив.</li>
-      <li>Доливать воду, когда хаб пришлёт уведомление.</li>
-      <li>Чехлы стирать в холодной воде и сушить в расправленном виде.</li>
+      <li>Два блока вместо одного.</li>
+      <li>Блок немного шумит, чутко спящим может мешать (Sleep Foundation).</li>
+      <li>Только дистиллированная вода. Раз в месяц нужно сливать воду и протирать бак.</li>
+      <li>Дороже Orion: queen $2.998 против $2.395.</li>
+      <li>Продаётся только в США, международных заказов нет. Модель вышла в мае 2026 года.</li>
     </ul></div>
   </div>
 </article>
@@ -447,19 +494,18 @@ table.couple tbody th{width:19%;color:var(--text)}
   <h2 class="reveal">Сравнение</h2>
   <div class="tbl-wrap reveal">
     <table>
-      <thead><tr><th></th><th>Eight Sleep Pod 6</th><th>Navien OptiSleep</th></tr></thead>
+      <thead><tr><th></th><th>Eight Sleep Pod 6</th><th>Orion</th><th>Chilipad 2.0</th></tr></thead>
       <tbody>
-        <tr><th>Две зоны</th><td data-l="Eight Sleep">✅ один хаб</td><td data-l="Navien">✅ один хаб</td></tr>
-        <tr><th>Хаб</th><td data-l="Eight Sleep" class="win">42×20×16,5 см, 6,9 кг</td><td data-l="Navien">~31×20×33 см, ~8 кг</td></tr>
-        <tr><th>Под кровать</th><td data-l="Eight Sleep" class="win">✅</td><td data-l="Navien">❌ в ногах кровати</td></tr>
-        <tr><th>Минимальная температура</th><td data-l="Eight Sleep" class="win">~12 °C</td><td data-l="Navien">18 °C</td></tr>
-        <tr><th>Максимальная температура</th><td data-l="Eight Sleep">~43 °C</td><td data-l="Navien" class="win">45 °C</td></tr>
-        <tr><th>Одна сторона греет, другая охлаждает</th><td data-l="Eight Sleep" class="win">✅ стороны независимы</td><td data-l="Navien">❌ режим общий для обеих</td></tr>
-        <tr><th>Подписка</th><td data-l="Eight Sleep">обязательна, от $199 в год</td><td data-l="Navien" class="win">нет</td></tr>
-        <tr><th>Трекинг сна</th><td data-l="Eight Sleep" class="win">лучший на рынке</td><td data-l="Navien">базовый</td></tr>
-        <tr><th>Уход за водой</th><td data-l="Eight Sleep" class="win">долив раз в пару месяцев</td><td data-l="Navien">замена раз в месяц</td></tr>
-        <tr><th>Напряжение</th><td data-l="Eight Sleep" class="win">120/240 В</td><td data-l="Navien">120 В</td></tr>
-        <tr><th>Цена для двоих</th><td data-l="Eight Sleep">$2.899–2.999 + подписка</td><td data-l="Navien" class="win">$1.999–2.199 (до 01.01 — $1.500–1.650)</td></tr>
+        <tr><th>Одна сторона греет, другая охлаждает</th><td data-l="Eight Sleep" class="win">✅</td><td data-l="Orion" class="win">✅</td><td data-l="Chilipad" class="win">✅</td></tr>
+        <tr><th>Блок</th><td data-l="Eight Sleep" class="win">один хаб 42×20×16,5 см, 6,9 кг</td><td data-l="Orion">одна башня ~61 см высотой, Ø 23 см</td><td data-l="Chilipad">два блока по 38×30×16,5 см, ~6,4 кг</td></tr>
+        <tr><th>Под кровать</th><td data-l="Eight Sleep" class="win">✅</td><td data-l="Orion">❌ рядом с кроватью</td><td data-l="Chilipad" class="win">✅ или рядом</td></tr>
+        <tr><th>Температура</th><td data-l="Eight Sleep">~12–43 °C</td><td data-l="Orion" class="win">10–45 °C</td><td data-l="Chilipad">13–46 °C</td></tr>
+        <tr><th>Подписка</th><td data-l="Eight Sleep">обязательна, от $199 в год</td><td data-l="Orion" class="win">не нужна (трекинг сна $250 в год по желанию)</td><td data-l="Chilipad" class="win">не нужна</td></tr>
+        <tr><th>Трекинг сна</th><td data-l="Eight Sleep" class="win">лучший на рынке</td><td data-l="Orion">по подписке</td><td data-l="Chilipad">нет, только сам замечает, что вы легли</td></tr>
+        <tr><th>Напряжение</th><td data-l="Eight Sleep" class="win">120/240 В</td><td data-l="Orion">не указано (США)</td><td data-l="Chilipad" class="win">110–240 В</td></tr>
+        <tr><th>Гарантия</th><td data-l="Eight Sleep">2 года, с подпиской Enhanced 5 лет</td><td data-l="Orion">2 года</td><td data-l="Chilipad">2 года</td></tr>
+        <tr><th>Вышла</th><td data-l="Eight Sleep">сентябрь 2026</td><td data-l="Orion">начало 2026</td><td data-l="Chilipad">май 2026</td></tr>
+        <tr><th>Цена для двоих (queen / king)</th><td data-l="Eight Sleep">$2.899 / $2.999 + подписка</td><td data-l="Orion" class="win">$2.395 / $2.595</td><td data-l="Chilipad">$2.998 / $3.198</td></tr>
       </tbody>
     </table>
   </div>
@@ -467,185 +513,17 @@ table.couple tbody th{width:19%;color:var(--text)}
 
 <!-- ============ RIO ============ -->
 <section id="rio">
-  <h2 class="reveal">С доставкой в Рио</h2>
+  <h2 class="reveal">Доставка в Рио</h2>
   <div class="tile reveal nodeliv">
-    <h3>🚫 Почему двухзонные системы не доставляют в Рио</h3>
+    <h3>🚫 Почему эти системы не доставляют в Рио</h3>
     <ul>
-      <li><b>Eight Sleep</b> — в Бразилии пока не продаётся, на сайте «Coming soon to Brazil».</li>
-      <li><b>Navien</b> — официальный магазин в Бразилию не доставляет, на Amazon.com.br нет в наличии.</li>
-      <li><b>Chilipad Cube Dual Zone</b> — на Amazon.com.br нет в наличии, дата поступления неизвестна.</li>
+      <li><b>Eight Sleep Pod 6</b> — в Бразилии пока не продаётся, на сайте «Coming soon to Brazil».</li>
+      <li><b>Orion</b> — продаётся только в США, доставка только по 48 штатам.</li>
+      <li><b>Chilipad 2.0</b> — продаётся только в США, международных заказов нет. Amazon.com в Бразилию его тоже не отправляет.</li>
+      <li><b>Eight Sleep Pod 4 и Pod 5</b> — новыми больше не продаются.</li>
     </ul>
   </div>
-  <h3 class="reveal" id="couple" style="margin:28px 0 12px;font-size:24px;letter-spacing:-.015em">Ему жарко, ей холодно: своя температура с каждой стороны</h3>
-  <div class="alert reveal"><p><b>Постельное бельё остаётся общим.</b> Двухзонных систем с доставкой в Рио нет, поэтому на кровать кладут рядом два наматрасника Twin. У каждого свой блок и свой пульт, и каждый настраивает температуру на своей стороне. Сверху одна общая простыня на резинке на всю кровать. HydroSnooze сам советует парам такую схему. Нужен широкий матрас: два наматрасника вместе 178 см (king).</p></div>
-  <div class="tbl-wrap reveal" style="margin-bottom:18px">
-    <table class="couple">
-      <thead><tr><th>Вариант</th><th>Своя температура у каждого</th><th>Одна сторона греет, другая охлаждает</th><th>В Рио</th><th>Для двоих</th></tr></thead>
-      <tbody>
-        <tr><th>2 × HydroSnooze Twin</th><td data-l="Своя температура" class="win">✅ у каждого свой блок и пульт, 15–55 °C</td><td data-l="Греет + охлаждает" class="win">✅ так пишет производитель</td><td data-l="В Рио" class="win">✅ Amazon.com.br, 8–12 января</td><td data-l="Для двоих">≈ $3.547 · 2 × 89 см · 120 В</td></tr>
-        <tr><th>Navien All Season Pro (queen, king)</th><td data-l="Своя температура" class="win">✅ две зоны от одного блока</td><td data-l="Греет + охлаждает">❌ режим общий. В COOL+ один может поставить 18 °C, другой до 35 °C. Теплее 35 °C — только в WARM, там минимум 28 °C</td><td data-l="В Рио">❌ на Amazon.com.br нет в наличии</td><td data-l="Для двоих">$1.999 / $2.199 (до 01.01 — $1.500 / $1.650), цены в США</td></tr>
-        <tr><th>Eight Sleep Pod 6</th><td data-l="Своя температура" class="win">✅ две зоны</td><td data-l="Греет + охлаждает" class="win">✅ стороны независимы</td><td data-l="В Рио">❌ в Бразилии «Coming soon»</td><td data-l="Для двоих">$2.899–2.999 + подписка</td></tr>
-      </tbody>
-    </table>
-  </div>
-  <p class="note reveal" style="margin-top:-6px">Ширина: HydroSnooze Twin 89×201 см (сайт производителя), два вместе 178 см, матрас king 76″ — 193 см. Отзывов мало: 3,6 из 5 (42 оценки) на Amazon.com.br.</p>
-
-  <div class="rio-grid">
-
-    <article class="rcard reveal">
-      <div class="gallery" data-gallery="hydro">
-        <button class="main-img" type="button" aria-label="Увеличить фото">
-          <img src="img/hydro-1.jpg" alt="HydroSnooze: блок, пульт и наматрасник" width="841" height="900" loading="lazy">
-          <span class="zoom-hint">🔍 Увеличить</span>
-        </button>
-        <div class="thumbs">
-          <button type="button" aria-pressed="true" data-src="img/hydro-1.jpg" data-alt="HydroSnooze: блок, пульт и наматрасник"><img src="img/hydro-1.jpg" alt="" loading="lazy"></button>
-          <button type="button" aria-pressed="false" data-src="img/hydro-2.jpg" data-alt="Панель HydroSnooze: режимы COOL и WARM, диапазон 59–131 °F"><img src="img/hydro-2.jpg" alt="" loading="lazy"></button>
-        </div>
-        <p class="credit">Фото: Amazon.com.br</p>
-      </div>
-      <div class="r-info">
-        <span class="badge blue">🛒 С доставкой в Рио</span>
-        <h3>HydroSnooze</h3>
-        <ul class="keys">
-          <li><span class="ok">✓</span><span><b>Охлаждает и греет:</b> 15–55 °C, по данным продавца. Режимы COOL и WARM, есть пульт.</span></li>
-          <li><span class="mid">~</span><span><b>Зона:</b> одна на наматрасник. Для двоих два комплекта Twin: у каждого свой блок и пульт. По словам производителя, один может охлаждать свою сторону, пока другой греет свою.</span></li>
-          <li><span class="mid">~</span><span><b>Напряжение:</b> 120 В ~ 60 Гц (американская версия HS2001, на Amazon.com.br продаётся она). В Рио в розетках 127 В / 60 Гц: частота та же, напряжение на ~6% выше. Производитель пишет, что каждая версия рассчитана только на свой регион. Перед покупкой спросите у них про 127 В: hi@hydrosnooze.com.</span></li>
-          <li><span class="mid">~</span><span><b>Рейтинг:</b> 3,6 из 5 (42 оценки). Мощность 300 Вт на нагрев, 170 Вт на охлаждение.</span></li>
-        </ul>
-        <div class="price">
-          <div><b>$1.774</b><span>Twin · R$ 10.019,63</span></div>
-          <div><b>$2.122</b><span>Super King 180×200 · R$ 11.986,25</span></div>
-        </div>
-        <p class="note" style="margin:0">Для двоих со своей температурой: 2 × Twin ≈ $3.547. Продаёт Amazon Global.</p>
-        <div class="buy">
-          <a class="btn" href="https://www.amazon.com.br/dp/B0DG8RGDPD">Twin на Amazon</a>
-          <a class="btn alt" href="https://www.amazon.com.br/dp/B0DG8Q67MZ">Super King</a>
-        </div>
-      </div>
-    </article>
-
-  </div>
-  <p class="note reveal">Цены, наличие и сроки — на Amazon.com.br на 25.12.2026 для доставки в Рио. Налоги на ввоз уже включены в цену. У товаров Amazon Global доставка стоит R$ 8,90 (≈ $1,58), привезут 8–12 января. Доллары — по курсу ЕЦБ на 24.12.2026: 1 R$ = $0,17702. Mercado Livre проверить не удалось: сайт блокирует автоматический просмотр (<a href="https://lista.mercadolivre.com.br/resfriamento-aquecimento-cama-agua">поиск там</a>). Напряжение в Рио — по данным распределительной компании Light: 60 Гц, 220/127 В.</p>
-</section>
-
-<!-- ============ ABROAD ============ -->
-<section id="abroad">
-  <h2 class="reveal">Заказ в Грузию, Казахстан, Сербию или Турцию</h2>
-  <p class="note reveal" style="margin-top:-8px">Из проверенных магазинов доставку в эти страны оформляет только Amazon.com (США). Цены на 25.12.2026 уже включают доставку и пошлины, которые Amazon берёт при заказе.</p>
-  <div class="tbl-wrap reveal" style="margin-bottom:18px">
-    <table class="couple">
-      <thead><tr><th>Страна</th><th>Navien King — две зоны от одного блока</th><th>2 × HydroSnooze Twin</th></tr></thead>
-      <tbody>
-        <tr><th>🇬🇪 Грузия</th><td data-l="Navien King" class="win">✅ ≈ $1.799: $1.649 + доставка $150, пошлины Amazon оценивает в $0</td><td data-l="2 × HydroSnooze" class="win">✅ ≈ $1.940 (2 × $970), привезут к 26 января</td></tr>
-        <tr><th>🇰🇿 Казахстан</th><td data-l="Navien King" class="win">✅ ≈ $2.553: доставка $351, пошлины $552</td><td data-l="2 × HydroSnooze" class="win">✅ ≈ $2.899 (2 × $1.450), к 22 января</td></tr>
-        <tr><th>🇷🇸 Сербия</th><td data-l="Navien King" class="win">✅ ≈ $2.706: доставка $439, пошлины $618</td><td data-l="2 × HydroSnooze" class="win">✅ ≈ $3.403 (2 × $1.701), к 5 января</td></tr>
-        <tr><th>🇹🇷 Турция</th><td data-l="Navien King">❌ Amazon.com не отправляет</td><td data-l="2 × HydroSnooze">❌ Amazon.com не отправляет</td></tr>
-      </tbody>
-    </table>
-  </div>
-  <div class="tile reveal nodeliv">
-    <h3>⚠️ Минусы</h3>
-    <ul>
-      <li><b>Navien King нет в наличии.</b> Заказ принимают, деньги спишут при отправке, срок поставки неизвестен. Размер Queen в эти страны не отправляют.</li>
-      <li><b>Напряжение.</b> Обе системы — американские версии на 120 В и 60 Гц. В этих странах 220–230 В и 50 Гц: нужен понижающий <a href="#transformer">трансформатор</a>, а работу на 50 Гц производители не подтверждают.</li>
-      <li><b>HydroSnooze</b>: сумма за две штуки примерная, Amazon посчитал доставку и пошлины за одну. В наличии осталось 3 штуки.</li>
-      <li><b>Не доставляют совсем:</b> Eight Sleep (в списке стран нет ни одной из этих четырёх), сайт Navien (только США), Chilipad Cube, сайт HydroSnooze (только США и ЕС), европейская версия HydroSnooze на Amazon.de.</li>
-      <li><b>Не проверено:</b> Trendyol (Турция) и Kaspi (Казахстан) блокируют автоматический просмотр.</li>
-    </ul>
-  </div>
-
-  <h3 class="sub-h reveal" id="transformer">🔌 Трансформатор для Navien и HydroSnooze</h3>
-  <div class="alert reveal"><p><b>Нужен понижающий трансформатор 220–240 → 110–120 В.</b> Частоту он не меняет: из розетки так и пойдёт 50 Гц вместо американских 60 Гц. Eight Sleep трансформатор не нужен: Pod 4 рассчитан на 110–240 В, Pod 6 — на 120/240 В.</p></div>
-  <div class="tile reveal nodeliv">
-    <h3>⚡ Какой мощности</h3>
-    <ul>
-      <li><b>2 × HydroSnooze:</b> один блок берёт до 300 Вт на нагреве, два — до 600 Вт. Rockstone советует брать трансформатор на 50% мощнее приборов: 600 × 1,5 = 900 Вт. Одного трансформатора на 1000 Вт хватит на оба блока.</li>
-      <li><b>Navien:</b> мощность не опубликована ни на сайте Navien, ни на Amazon, там написано только «Low-voltage DC design». Перед покупкой спросите Navien или посмотрите наклейку на блоке. Трансформатора на 1000 Вт хватит, если блок берёт не больше ≈ 650 Вт (1000 / 1,5).</li>
-    </ul>
-  </div>
-  <div class="tr-grid" style="margin-top:16px">
-
-    <article class="rcard reveal">
-      <div class="gallery" data-gallery="tr1">
-        <button class="main-img" type="button" aria-label="Увеличить фото">
-          <img src="img/tr-yinleader.jpg" alt="Трансформатор Yinleader на 1000 Вт со съёмным шнуром" width="900" height="832" loading="lazy">
-          <span class="zoom-hint">🔍 Увеличить</span>
-        </button>
-        <div class="thumbs" hidden><button type="button" aria-pressed="true" data-src="img/tr-yinleader.jpg" data-alt="Трансформатор Yinleader на 1000 Вт со съёмным шнуром"></button></div>
-        <p class="credit">Фото: Amazon.com</p>
-      </div>
-      <div class="r-info">
-        <span class="badge green">★ Рекомендую</span>
-        <h3>Yinleader 1000 Вт</h3>
-        <ul class="keys">
-          <li><span class="ok">✓</span><span><b>Можно круглосуточно:</b> тороидальный, производитель заявляет работу 24/7.</span></li>
-          <li><span class="ok">✓</span><span><b>Рейтинг:</b> 4,5 из 5 (582 оценки). Дешевле всех с доставкой.</span></li>
-          <li><span class="mid">~</span><span><b>Шнур съёмный, вилка американская:</b> нужен переходник или местный шнур. Гарантия 1 год.</span></li>
-        </ul>
-        <div class="price">
-          <div><b>$105</b><span>🇬🇪 Грузия</span></div>
-          <div><b>$176</b><span>🇰🇿 Казахстан</span></div>
-          <div><b>$219</b><span>🇷🇸 Сербия</span></div>
-        </div>
-        <div class="buy"><a href="https://www.amazon.com/dp/B07T1GXSH3">На Amazon.com</a></div>
-      </div>
-    </article>
-
-    <article class="rcard reveal">
-      <div class="gallery" data-gallery="tr2">
-        <button class="main-img" type="button" aria-label="Увеличить фото">
-          <img src="img/tr-rockstone.jpg" alt="Трансформатор Rockstone Power RT1000W" width="900" height="587" loading="lazy">
-          <span class="zoom-hint">🔍 Увеличить</span>
-        </button>
-        <div class="thumbs" hidden><button type="button" aria-pressed="true" data-src="img/tr-rockstone.jpg" data-alt="Трансформатор Rockstone Power RT1000W"></button></div>
-        <p class="credit">Фото: Amazon.com</p>
-      </div>
-      <div class="r-info">
-        <span class="badge gray">Больше всего отзывов</span>
-        <h3>Rockstone Power 1000 Вт</h3>
-        <ul class="keys">
-          <li><span class="ok">✓</span><span><b>Рейтинг:</b> 4,4 из 5 (695 оценок). Гарантия 3 года.</span></li>
-          <li><span class="ok">✓</span><span><b>Защита:</b> металлический корпус, автомат и предохранитель.</span></li>
-          <li><span class="mid">~</span><span><b>В комплекте</b> американский шнур и европейский переходник.</span></li>
-        </ul>
-        <div class="price">
-          <div><b>$110</b><span>🇬🇪 Грузия</span></div>
-          <div><b>$194</b><span>🇰🇿 Казахстан</span></div>
-          <div><b>$274</b><span>🇷🇸 Сербия</span></div>
-        </div>
-        <div class="buy"><a class="alt" href="https://www.amazon.com/dp/B00CLY1WPU">На Amazon.com</a></div>
-      </div>
-    </article>
-
-    <article class="rcard reveal">
-      <div class="gallery" data-gallery="tr3">
-        <button class="main-img" type="button" aria-label="Увеличить фото">
-          <img src="img/tr-litefuze.jpg" alt="Трансформатор LiteFuze LT-2000 с европейской и американскими розетками" width="900" height="578" loading="lazy">
-          <span class="zoom-hint">🔍 Увеличить</span>
-        </button>
-        <div class="thumbs" hidden><button type="button" aria-pressed="true" data-src="img/tr-litefuze.jpg" data-alt="Трансформатор LiteFuze LT-2000 с европейской и американскими розетками"></button></div>
-        <p class="credit">Фото: Amazon.com</p>
-      </div>
-      <div class="r-info">
-        <span class="badge gray">С двойным запасом</span>
-        <h3>LiteFuze LT-2000 (2000 Вт)</h3>
-        <ul class="keys">
-          <li><span class="ok">✓</span><span><b>2000 Вт:</b> запас, если у Navien мощность окажется больше.</span></li>
-          <li><span class="ok">✓</span><span><b>Надёжность:</b> тороидальный, сертификат CE, заземление от входа до выхода. Гарантия 5 лет.</span></li>
-          <li><span class="mid">~</span><span><b>Рейтинг:</b> 4,3 из 5 (109 оценок). Самый дорогой.</span></li>
-        </ul>
-        <div class="price">
-          <div><b>$161</b><span>🇬🇪 Грузия</span></div>
-          <div><b>$310</b><span>🇰🇿 Казахстан</span></div>
-          <div><b>$332</b><span>🇷🇸 Сербия</span></div>
-        </div>
-        <div class="buy"><a class="alt" href="https://www.amazon.com/dp/B008GQTW18">На Amazon.com</a></div>
-      </div>
-    </article>
-
-  </div>
-  <p class="note reveal">Цены с Amazon.com на 25.12.2026, уже с доставкой и пошлинами. Сам трансформатор стоит $62,99 / $56,99 / $99,99. В Грузию пошлины $0, привезут к 22 января. В Казахстан тоже к 22 января, в Сербию к 5 января. Трансформатор тяжёлый, и доставка в Казахстан и Сербию стоит дороже его самого. Такой же на 1000 Вт можно поискать в местных магазинах, их я не проверяла.</p>
+  <p class="note reveal">Проверено 25.12.2026. Mercado Livre проверить не удалось: сайт блокирует автоматический просмотр.</p>
 </section>
 
 <!-- ============ VERDICT ============ -->
@@ -655,10 +533,10 @@ table.couple tbody th{width:19%;color:var(--text)}
     <img class="sticker" id="sticker" src="img/sticker-cat.jpg" alt="Милый котик спит, свернувшись клубочком на кровати" width="104" height="104">
   </div>
   <div class="verdict" style="margin-top:20px">
-    <div class="v top reveal"><h3>🥇 Eight Sleep Pod 6</h3><p>Лучше всего подходит под ваши главные условия: самый компактный хаб помещается под кровать, у каждого своя сторона, охлаждает сильнее всех и работает при любом напряжении. Он дороже, первый год нужна подписка, и в Бразилии он пока не продаётся. Проверенный временем предшественник Pod 4 тоже с двумя зонами и питанием 110–240 В, но новым его уже не купить, только б/у без гарантии.</p></div>
-    <div class="v reveal d1"><h3>🥈 Navien OptiSleep</h3><p>Разумная альтернатива, если хочется без подписки и заметно дешевле. Взамен он охлаждает слабее, а его хаб стоит на виду. В Рио его не доставляют.</p></div>
-    <div class="v wide reveal d2"><h3>🛒 Доставка в Рио и своя температура у каждого</h3><p>Двухзонных систем с доставкой в Рио сейчас нет, поэтому рядом кладут два однозонных комплекта под одну общую простыню. Из найденного на Amazon.com.br подходит 2 × HydroSnooze Twin ≈ $3.547. У каждого свой блок и пульт, один может греть, пока другой охлаждает. Питание 120 В, а в Рио 127 В, поэтому перед заказом стоит спросить производителя. Navien и Eight Sleep с двумя зонами от одного блока в Рио не доставляют.</p></div>
-    <div class="v wide reveal d3"><h3>🌍 Если заказывать в другую страну</h3><p>Дешевле всего Грузия: Navien King с двумя зонами от одного блока ≈ $1.799 с доставкой через Amazon.com. Но сейчас его нет в наличии, и нужен трансформатор на 110–120 В: Yinleader на 1000 Вт ≈ $105 с доставкой в Грузию. Его хватит на 2 × HydroSnooze, а для Navien сначала нужно узнать мощность. В Турцию ни одну из систем не доставляют.</p></div>
+    <div class="v top reveal"><h3>🥇 Eight Sleep Pod 6</h3><p>Лучше всего подходит под ваши условия. Один компактный хаб убирается под кровать, одна сторона может греть, пока другая охлаждает, и охлаждает он сильнее всех. Минусы: дороже, первый год нужна подписка, в Бразилии пока не продаётся. Проверенный предшественник Pod 4 можно найти только б/у без гарантии.</p></div>
+    <div class="v reveal d1"><h3>🥈 Orion Sleep System</h3><p>Без подписки и дешевле: queen $2.395. Стороны тоже независимы, диапазон самый широкий — от 10 до 45 °C. Но башня высотой около 61 см стоит рядом с кроватью, слышен гул, модель вышла только в начале 2026 года и продаётся лишь в США.</p></div>
+    <div class="v reveal d2"><h3>🥉 Chilipad 2.0</h3><p>У каждого свой блок, система работает без интернета и подходит под 127 В. Взамен под кроватью два блока, а цена выше, чем у Orion: queen $2.998. Продаётся только в США.</p></div>
+    <div class="v reveal d3"><h3>🚫 Доставка в Рио</h3><p>Ни одну из трёх систем в Бразилию сейчас не доставляют.</p></div>
   </div>
 </section>
 
