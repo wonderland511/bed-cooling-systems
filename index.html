@@ -142,13 +142,56 @@ footer li{margin:4px 0;word-break:break-word}
 .why .tile.yes{border-color:color-mix(in srgb,var(--good) 40%,transparent)}
 .why .tile.no{border-color:color-mix(in srgb,var(--bad) 35%,transparent)}
 .why .tile p{color:var(--text)}
+
+/* heat */
+.heat{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media (max-width:820px){.heat{grid-template-columns:1fr}}
+.heat .tile{display:flex;flex-direction:column;gap:12px}
+.heat .tile p{color:var(--text)}
+.heat .tile .note{margin:0}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-size:14px;font-weight:600;padding:7px 12px;border-radius:999px;background:var(--card2)}
+.chip.warm{background:color-mix(in srgb,#ff8a4c 18%,transparent);color:color-mix(in srgb,#ff8a4c 70%,var(--text))}
+.chip.cool{background:color-mix(in srgb,var(--accent) 16%,transparent);color:color-mix(in srgb,var(--accent) 70%,var(--text))}
+
+/* rio */
+:root{--on-accent:#06121f}
+@media (prefers-color-scheme: light){:root{--on-accent:#ffffff}}
+.callouts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:18px}
+@media (max-width:820px){.callouts{grid-template-columns:1fr}}
+.callouts .tile p{color:var(--text)}
+.alert{background:color-mix(in srgb,var(--warn) 12%,var(--card));border:1px solid color-mix(in srgb,var(--warn) 35%,transparent);border-radius:20px;padding:16px 20px;margin-bottom:18px}
+.alert p{margin:0}
+.rio-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:820px){.rio-grid{grid-template-columns:1fr}}
+.rcard{background:var(--card);border:1px solid var(--line);border-radius:24px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.rcard .gallery{padding:12px}
+.rcard .main-img{aspect-ratio:4/3;background:#fff}
+.rcard .main-img img{object-fit:contain}
+.rcard .thumbs button{flex:0 0 76px;aspect-ratio:1/1;background:#fff;min-height:56px}
+.r-info .badge{align-self:flex-start}
+.rcard .thumbs img{object-fit:contain}
+.r-info{padding:6px 20px 22px;display:flex;flex-direction:column;gap:12px;flex:1}
+.r-info h3{margin:6px 0 0;font-size:23px;letter-spacing:-.015em}
+.r-info .keys li{padding:10px 12px;font-size:15px}
+.r-info .price{margin-top:0}
+.r-info .price b{font-size:20px}
+.badge.blue{background:color-mix(in srgb,var(--accent) 16%,transparent);color:color-mix(in srgb,var(--accent) 75%,var(--text))}
+.badge.green{background:color-mix(in srgb,var(--good) 16%,transparent);color:color-mix(in srgb,var(--good) 75%,var(--text))}
+.badge.gray{background:var(--card2);color:var(--text)}
+.buy{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto}
+.buy a{flex:1 1 160px;display:flex;align-items:center;justify-content:center;min-height:50px;border-radius:14px;background:var(--accent);color:var(--on-accent);text-decoration:none;font-weight:600;padding:8px 14px;text-align:center;line-height:1.25}
+.buy a.alt{background:var(--card2);color:var(--text);border:1px solid var(--line)}
+.buy a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.jump a.full{grid-column:1/-1}
+.v.wide{grid-column:1/-1}
 </style>
 </head>
 <body>
 
 <header class="hero">
   <div class="wrap">
-    <span class="eyebrow reveal">Сравнение · октябрь 2026</span>
+    <span class="eyebrow reveal">Сравнение · обновлено 25.12.2026</span>
     <h1 class="reveal d1">Две системы<br>охлаждения кровати</h1>
     <p class="lead reveal d2">Подобраны под ваши главные условия. Обе системы гоняют охлаждённую или подогретую воду через тонкий чехол на матрасе.</p>
     <ul class="conds reveal d3">
@@ -159,6 +202,8 @@ footer li{margin:4px 0;word-break:break-word}
     <div class="jump reveal d3">
       <a class="btn" href="#eight">🥇 Eight Sleep Pod 6</a>
       <a class="btn" href="#navien">🥈 Navien OptiSleep</a>
+      <a class="btn" href="#heat">🔥 А греть могут?</a>
+      <a class="btn" href="#rio">🛒 С доставкой в Рио</a>
     </div>
   </div>
 </header>
@@ -166,10 +211,12 @@ footer li{margin:4px 0;word-break:break-word}
 <nav class="toc" aria-label="Разделы">
   <div class="wrap">
     <a href="#why">Почему водяная</a>
+    <a href="#heat">Нагрев</a>
     <a href="#eight">Eight Sleep</a>
     <a href="#navien">Navien</a>
     <a href="#compare">Сравнение</a>
     <a href="#import">Покупка и ввоз</a>
+    <a href="#rio">Доставка в Рио</a>
     <a href="#verdict">Вывод</a>
   </div>
 </nav>
@@ -182,6 +229,26 @@ footer li{margin:4px 0;word-break:break-word}
   <div class="why">
     <div class="tile no reveal"><h3>❌ Воздушные (например, BedJet)</h3><p>Своего охлаждающего блока у них нет: вентилятор просто задувает под одеяло воздух из комнаты. Поэтому кровать не станет холоднее комнаты. Чтобы было прохладнее, всё равно нужно охлаждать саму комнату кондиционером.</p></div>
     <div class="tile yes reveal d1"><h3>✅ Водяные (Eight Sleep, Navien)</h3><p>Хаб сам охлаждает воду и гоняет её через чехол на матрасе. Так кровать становится холоднее комнатной температуры без кондиционера, и у каждого своя температура.</p></div>
+  </div>
+</section>
+
+<!-- ============ HEAT ============ -->
+<section id="heat">
+  <h2 class="reveal">А греть они тоже могут?</h2>
+  <p class="lead reveal" style="margin:-6px 0 18px;text-align:left">Да, обе. По чехлу течёт та же вода, только хаб её не охлаждает, а подогревает. Разница в том, может ли один человек греться, пока другой охлаждается.</p>
+  <div class="heat">
+    <div class="tile reveal">
+      <h3>Eight Sleep Pod 6</h3>
+      <div class="chips"><span class="chip cool">❄️ от ~12 °C</span><span class="chip warm">🔥 до ~43 °C</span></div>
+      <p>Каждая сторона работает отдельно: одна может греть, а другая в это же время охлаждать. Кровать начинает охлаждаться или прогреваться за час до заданного времени сна, а ночью температура подстраивается сама.</p>
+      <p class="note">Без подписки Autopilot (первые 12 месяцев она обязательна) остаётся только ручная регулировка каждой стороны: расписания и автоподстройки уже нет.</p>
+    </div>
+    <div class="tile reveal d1">
+      <h3>Navien OptiSleep All Season Pro</h3>
+      <div class="chips"><span class="chip cool">❄️ COOL+ 18–35 °C</span><span class="chip warm">🔥 WARM 28–45 °C</span></div>
+      <p>Режим включают вручную, и он общий для обеих сторон: либо обе стороны греют, либо обе охлаждают. В пределах режима каждый ставит свою температуру, например 30 и 34 °C в WARM.</p>
+      <p class="note">В приложении есть расписание по дням недели. Режим можно менять по сезону или когда захочется.</p>
+    </div>
   </div>
 </section>
 
@@ -286,6 +353,7 @@ footer li{margin:4px 0;word-break:break-word}
     <div class="box minus"><h3>Минусы</h3><ul>
       <li>Хаб крупнее и стоит на виду.</li>
       <li>Охлаждает слабее Eight Sleep (18 °C против примерно 12 °C).</li>
+      <li>Режим (охлаждение или нагрев) общий для обеих сторон: один не может греться, пока другой охлаждается.</li>
       <li>Нет трекинга сна уровня Eight Sleep.</li>
       <li>Модель вышла в июне 2026 года, долгосрочной статистики надёжности пока нет.</li>
       <li>Продаётся только в США, сервиса в Казахстане, Сербии, Турции и Бразилии нет.</li>
@@ -317,6 +385,7 @@ footer li{margin:4px 0;word-break:break-word}
         <tr><th>Под кровать</th><td data-l="Eight Sleep" class="win">✅</td><td data-l="Navien">❌ в ногах кровати</td></tr>
         <tr><th>Минимальная температура</th><td data-l="Eight Sleep" class="win">~12 °C</td><td data-l="Navien">18 °C</td></tr>
         <tr><th>Максимальная температура</th><td data-l="Eight Sleep">~43 °C</td><td data-l="Navien" class="win">45 °C</td></tr>
+        <tr><th>Одна сторона греет, другая охлаждает</th><td data-l="Eight Sleep" class="win">✅ стороны независимы</td><td data-l="Navien">❌ режим общий для обеих</td></tr>
         <tr><th>Подписка</th><td data-l="Eight Sleep">обязательна, от $199 в год</td><td data-l="Navien" class="win">нет</td></tr>
         <tr><th>Трекинг сна</th><td data-l="Eight Sleep" class="win">лучший на рынке</td><td data-l="Navien">базовый</td></tr>
         <tr><th>Уход за водой</th><td data-l="Eight Sleep" class="win">долив раз в пару месяцев</td><td data-l="Navien">замена раз в месяц</td></tr>
@@ -352,6 +421,147 @@ footer li{margin:4px 0;word-break:break-word}
   </div>
 </section>
 
+<!-- ============ RIO ============ -->
+<section id="rio">
+  <h2 class="reveal">С доставкой в Рио</h2>
+  <div class="callouts">
+    <div class="tile reveal"><h3>🛒 Amazon.com.br</h3><p>Нашлись водяные системы «охлаждение + нагрев» от малоизвестных марок. Почти все продаёт и отправляет Amazon Global. Доставка в Рио проверена, налоги на ввоз уже в цене, доплачивать ничего не нужно.</p></div>
+    <div class="tile reveal d1"><h3>⏳ Eight Sleep, Navien</h3><p>Eight Sleep в Бразилии пока не продаётся: на их сайте «Coming soon to Brazil», есть только лист ожидания. Navien, Eight Sleep и Sleepme (ChiliPad) на Amazon.com.br не нашлись.</p></div>
+    <div class="tile reveal d2"><h3>🟡 Mercado Livre</h3><p>Проверить не получилось: сайт блокирует автоматический просмотр и просит войти в аккаунт. Можно посмотреть самим: <a href="https://lista.mercadolivre.com.br/resfriamento-aquecimento-cama-agua">поиск на Mercado Livre</a>.</p></div>
+  </div>
+  <div class="alert reveal"><p><b>Главное ограничение: у всех вариантов ниже одна зона на весь коврик.</b> Чтобы у каждого была своя температура, нужны два комплекта Twin (по ~1 м шириной), положенные рядом. Вместе это ~2 м, примерно ширина кровати king. Рейтинги у всех средние (2,5–3,6 из 5), отзывов мало.</p></div>
+
+  <div class="rio-grid">
+
+    <article class="rcard reveal">
+      <div class="gallery" data-gallery="hydro">
+        <button class="main-img" type="button" aria-label="Увеличить фото">
+          <img src="img/hydro-1.jpg" alt="HydroSnooze: блок, пульт и наматрасник" width="841" height="900" loading="lazy">
+          <span class="zoom-hint">🔍 Увеличить</span>
+        </button>
+        <div class="thumbs">
+          <button type="button" aria-pressed="true" data-src="img/hydro-1.jpg" data-alt="HydroSnooze: блок, пульт и наматрасник"><img src="img/hydro-1.jpg" alt="" loading="lazy"></button>
+          <button type="button" aria-pressed="false" data-src="img/hydro-2.jpg" data-alt="Панель HydroSnooze: режимы COOL и WARM, диапазон 59–131 °F"><img src="img/hydro-2.jpg" alt="" loading="lazy"></button>
+        </div>
+        <p class="credit">Фото: Amazon.com.br</p>
+      </div>
+      <div class="r-info">
+        <span class="badge blue">👍 Больше всего отзывов</span>
+        <h3>HydroSnooze</h3>
+        <ul class="keys">
+          <li><span class="ok">✓</span><span><b>Охлаждает и греет:</b> 15–55 °C, по данным продавца. Режимы COOL и WARM, есть пульт.</span></li>
+          <li><span class="mid">~</span><span><b>Зона:</b> одна (один блок на один наматрасник).</span></li>
+          <li><span class="mid">~</span><span><b>Рейтинг:</b> 3,6 из 5 (42 оценки). Мощность 300 Вт на нагрев, 170 Вт на охлаждение. Напряжение в карточке не указано.</span></li>
+        </ul>
+        <div class="price">
+          <div><b>$1.774</b><span>Twin · R$ 10.019,63</span></div>
+          <div><b>$2.122</b><span>Super King 180×200 · R$ 11.986,25</span></div>
+        </div>
+        <p class="note" style="margin:0">Для двоих со своей температурой: 2 × Twin ≈ $3.547. Продаёт Amazon Global.</p>
+        <div class="buy">
+          <a class="btn" href="https://www.amazon.com.br/dp/B0DG8RGDPD">Twin на Amazon</a>
+          <a class="btn alt" href="https://www.amazon.com.br/dp/B0DG8Q67MZ">Super King</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="rcard reveal d1">
+      <div class="gallery" data-gallery="hubdic">
+        <button class="main-img" type="button" aria-label="Увеличить фото">
+          <img src="img/hubdic-1.jpg" alt="HuBDIC Feelsleep: блок, наматрасник и приложение" width="900" height="836" loading="lazy">
+          <span class="zoom-hint">🔍 Увеличить</span>
+        </button>
+        <div class="thumbs">
+          <button type="button" aria-pressed="true" data-src="img/hubdic-1.jpg" data-alt="HuBDIC Feelsleep: блок, наматрасник и приложение"><img src="img/hubdic-1.jpg" alt="" loading="lazy"></button>
+          <button type="button" aria-pressed="false" data-src="img/hubdic-2.jpg" data-alt="HuBDIC Feelsleep на кровати, диапазон 65–115 °F"><img src="img/hubdic-2.jpg" alt="" loading="lazy"></button>
+        </div>
+        <p class="credit">Фото: Amazon.com.br</p>
+      </div>
+      <div class="r-info">
+        <span class="badge green">📱 Компактный, с приложением</span>
+        <h3>HuBDIC Feelsleep</h3>
+        <ul class="keys">
+          <li><span class="ok">✓</span><span><b>Охлаждает и греет:</b> 18–46 °C. Приложение по Bluetooth: расписание, автовключение и автовыключение.</span></li>
+          <li><span class="mid">~</span><span><b>Зона:</b> одна. Наматрасник толщиной ~1 мм, не пропускает воду. 150 Вт.</span></li>
+          <li><span class="mid">~</span><span><b>Рейтинг:</b> отзывов почти нет: Twin 5 из 5 (1 оценка), Queen 2,5 из 5 (3 оценки). Напряжение в карточке не указано.</span></li>
+        </ul>
+        <div class="price">
+          <div><b>$1.351</b><span>Twin 101×193 · R$ 7.633,35</span></div>
+          <div><b>$1.564</b><span>Queen 145×193 · R$ 8.833,50</span></div>
+        </div>
+        <p class="note" style="margin:0">Для двоих со своей температурой: 2 × Twin ≈ $2.703. Продаёт Amazon Global.</p>
+        <div class="buy">
+          <a class="btn" href="https://www.amazon.com.br/dp/B0G1Y22HS6">Twin на Amazon</a>
+          <a class="btn alt" href="https://www.amazon.com.br/dp/B0G1XZKQCV">Queen</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="rcard reveal">
+      <div class="gallery" data-gallery="thermacycle">
+        <button class="main-img" type="button" aria-label="Увеличить фото">
+          <img src="img/thermacycle-1.jpg" alt="Thermacycle: блок с пультом и наматрасник" width="900" height="612" loading="lazy">
+          <span class="zoom-hint">🔍 Увеличить</span>
+        </button>
+        <div class="thumbs">
+          <button type="button" aria-pressed="true" data-src="img/thermacycle-1.jpg" data-alt="Thermacycle: блок с пультом и наматрасник"><img src="img/thermacycle-1.jpg" alt="" loading="lazy"></button>
+          <button type="button" aria-pressed="false" data-src="img/thermacycle-2.jpg" data-alt="Thermacycle: бак 800 мл, диапазон 46–118 °F"><img src="img/thermacycle-2.jpg" alt="" loading="lazy"></button>
+        </div>
+        <p class="credit">Фото: Amazon.com.br</p>
+      </div>
+      <div class="r-info">
+        <span class="badge gray">🛏 Одна температура на двоих</span>
+        <h3>Thermacycle</h3>
+        <ul class="keys">
+          <li><span class="ok">✓</span><span><b>Охлаждает и греет:</b> 8–48 °C, по данным продавца. Есть пульт и таймер.</span></li>
+          <li><span class="mid">~</span><span><b>Зона:</b> одна на всю кровать queen. Подходит, если обоим комфортна одинаковая температура.</span></li>
+          <li><span class="mid">~</span><span><b>Рейтинг:</b> 3,5 из 5 (27 оценок). Напряжение в карточке не указано.</span></li>
+        </ul>
+        <div class="price">
+          <div><b>$926</b><span>Queen 152×200 · R$ 5.231,96</span></div>
+        </div>
+        <p class="note" style="margin:0">Продаёт Amazon Global.</p>
+        <div class="buy">
+          <a class="btn" href="https://www.amazon.com.br/dp/B09NW971SR">Открыть на Amazon</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="rcard reveal d1">
+      <div class="gallery" data-gallery="imyhoo">
+        <button class="main-img" type="button" aria-label="Увеличить фото">
+          <img src="img/imyhoo-1.jpg" alt="IMYHOO CH-100: блок с ручкой и сложенный коврик" width="900" height="477" loading="lazy">
+          <span class="zoom-hint">🔍 Увеличить</span>
+        </button>
+        <div class="thumbs">
+          <button type="button" aria-pressed="true" data-src="img/imyhoo-1.jpg" data-alt="IMYHOO CH-100: блок с ручкой и сложенный коврик"><img src="img/imyhoo-1.jpg" alt="" loading="lazy"></button>
+          <button type="button" aria-pressed="false" data-src="img/imyhoo-2.jpg" data-alt="IMYHOO CH-100 в использовании, характеристики"><img src="img/imyhoo-2.jpg" alt="" loading="lazy"></button>
+        </div>
+        <p class="credit">Фото: Amazon.com.br</p>
+      </div>
+      <div class="r-info">
+        <span class="badge gray">💸 Самый дешёвый</span>
+        <h3>IMYHOO CH-100</h3>
+        <ul class="keys">
+          <li><span class="ok">✓</span><span><b>Охлаждает и греет:</b> 12–46 °C на картинке продавца, в описании 18–48 °C, то есть цифры расходятся. Питание 100–240 В.</span></li>
+          <li><span class="mid">~</span><span><b>Зона:</b> одна, коврик 85×200 см на одного. Сделан скорее для кемпинга. <b>Сам выключается через 10 часов.</b></span></li>
+          <li><span class="mid">~</span><span><b>Рейтинг:</b> 3,3 из 5 (21 оценка). Продаёт сторонний продавец HuaYe Tech, не Amazon.</span></li>
+        </ul>
+        <div class="price">
+          <div><b>$457</b><span>1 шт. · R$ 2.579,16</span></div>
+          <div><b>$913</b><span>2 шт. на двоих</span></div>
+        </div>
+        <p class="note" style="margin:0">Доставка бесплатная, 25–29 января.</p>
+        <div class="buy">
+          <a class="btn" href="https://www.amazon.com.br/dp/B0DCNXF9SS">Открыть на Amazon</a>
+        </div>
+      </div>
+    </article>
+
+  </div>
+  <p class="note reveal">Цены, наличие и сроки — на Amazon.com.br на 25.12.2026 для доставки в Рио. Налоги на ввоз уже включены в цену. У товаров Amazon Global доставка стоит R$ 8,90 (≈ $1,58), привезут 8–12 января. Доллары — по курсу ЕЦБ на 24.12.2026: 1 R$ = $0,17702. Для сравнения: Navien queen с двумя зонами, купленный в США, с налогом при ввозе в Бразилию обходится примерно в $2.049 ($1.699 + ≈ $350, <a href="#import">таблица выше</a>), но его нужно везти в багаже самим.</p>
+</section>
+
 <!-- ============ VERDICT ============ -->
 <section id="verdict">
   <div class="h-with-sticker">
@@ -361,6 +571,7 @@ footer li{margin:4px 0;word-break:break-word}
   <div class="verdict" style="margin-top:20px">
     <div class="v top reveal"><h3>🥇 Eight Sleep Pod 6</h3><p>Лучше всего подходит под ваши главные условия: самый компактный хаб помещается под кровать, у каждого своя сторона, охлаждает сильнее всех, работает при любом напряжении и удобнее всего для поездок. Он дороже, и первый год нужна подписка.</p></div>
     <div class="v reveal d1"><h3>🥈 Navien OptiSleep</h3><p>Разумная альтернатива, если хочется без подписки и заметно дешевле. Взамен он охлаждает слабее, его хаб стоит на виду, а возить его тяжелее.</p></div>
+    <div class="v wide reveal d2"><h3>🛒 Если нужна доставка прямо в Рио</h3><p>На Amazon.com.br продаются только однозонные системы малоизвестных марок, зато налоги уже в цене. По отзывам надёжнее всех HydroSnooze. Чтобы у каждого была своя температура, нужно два комплекта Twin ≈ $3.547. Это дороже, чем Navien с двумя зонами из США, ввезённый в багаже (≈ $2.049 вместе с налогом). Компромисс дешевле — два HuBDIC Feelsleep Twin ≈ $2.703, но отзывов о них почти нет.</p></div>
   </div>
 </section>
 
