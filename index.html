@@ -157,9 +157,9 @@ footer li{margin:4px 0;word-break:break-word}
 /* rio */
 :root{--on-accent:#06121f}
 @media (prefers-color-scheme: light){:root{--on-accent:#ffffff}}
-.callouts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:18px}
-@media (max-width:820px){.callouts{grid-template-columns:1fr}}
-.callouts .tile p{color:var(--text)}
+.nodeliv{margin-bottom:6px}
+.nodeliv ul{margin:0;padding-left:20px}
+.nodeliv li{margin:8px 0}
 .alert{background:color-mix(in srgb,var(--warn) 12%,var(--card));border:1px solid color-mix(in srgb,var(--warn) 35%,transparent);border-radius:20px;padding:16px 20px;margin-bottom:18px}
 .alert p{margin:0}
 .rio-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
@@ -357,7 +357,7 @@ table.couple tbody th{width:19%;color:var(--text)}
       <li>Режим (охлаждение или нагрев) общий для обеих сторон: один не может греться, пока другой охлаждается.</li>
       <li>Нет трекинга сна уровня Eight Sleep.</li>
       <li>Модель вышла в июне 2026 года, долгосрочной статистики надёжности пока нет.</li>
-      <li>Продаётся только в США, в Рио не доставляется, сервиса в Бразилии нет.</li>
+      <li>В Рио не доставляется, сервиса в Бразилии нет.</li>
       <li>Питание только 120 В, а в Рио в розетках 127 В: стоит уточнить у Navien.</li>
     </ul></div>
     <div class="box"><h3>💧 Уход</h3><ul>
@@ -395,10 +395,13 @@ table.couple tbody th{width:19%;color:var(--text)}
 <!-- ============ RIO ============ -->
 <section id="rio">
   <h2 class="reveal">С доставкой в Рио</h2>
-  <div class="callouts">
-    <div class="tile reveal"><h3>🛒 Amazon.com.br</h3><p>Нашлись водяные системы «охлаждение + нагрев» от малоизвестных марок. Почти все продаёт и отправляет Amazon Global. Доставка в Рио проверена, налоги на ввоз уже в цене, доплачивать ничего не нужно.</p></div>
-    <div class="tile reveal d1"><h3>⏳ Двухзонные системы</h3><p>Eight Sleep в Бразилии пока не продаётся: на их сайте «Coming soon to Brazil», есть только лист ожидания. Navien All Season Pro и Chilipad Cube Dual Zone в каталоге Amazon.com.br есть, но с пометкой «Não disponível» и без даты поступления.</p></div>
-    <div class="tile reveal d2"><h3>🟡 Mercado Livre</h3><p>Проверить не получилось: сайт блокирует автоматический просмотр и просит войти в аккаунт. Можно посмотреть самим: <a href="https://lista.mercadolivre.com.br/resfriamento-aquecimento-cama-agua">поиск на Mercado Livre</a>.</p></div>
+  <div class="tile reveal nodeliv">
+    <h3>🚫 Почему двухзонные системы не доставляют в Рио</h3>
+    <ul>
+      <li><b>Eight Sleep</b> — в Бразилии пока не продаётся, на сайте «Coming soon to Brazil».</li>
+      <li><b>Navien</b> — официальный магазин в Бразилию не доставляет, на Amazon.com.br нет в наличии.</li>
+      <li><b>Chilipad Cube Dual Zone</b> — на Amazon.com.br нет в наличии, дата поступления неизвестна.</li>
+    </ul>
   </div>
   <h3 class="reveal" id="couple" style="margin:28px 0 12px;font-size:24px;letter-spacing:-.015em">Ему жарко, ей холодно: своя температура с каждой стороны</h3>
   <div class="alert reveal"><p><b>Постельное бельё остаётся общим.</b> Двухзонных систем с доставкой в Рио нет, поэтому на кровать кладут рядом два наматрасника Twin. У каждого свой блок и свой пульт или приложение, и каждый настраивает температуру на своей стороне. Сверху одна общая простыня на резинке на всю кровать. HydroSnooze и HuBDIC сами советуют парам такую схему. Нужен широкий матрас, около 180–200 см (king).</p></div>
@@ -408,14 +411,12 @@ table.couple tbody th{width:19%;color:var(--text)}
       <tbody>
         <tr><th>2 × HydroSnooze Twin</th><td data-l="Своя температура" class="win">✅ у каждого свой блок и пульт, 15–55 °C</td><td data-l="Греет + охлаждает" class="win">✅ так пишет производитель</td><td data-l="В Рио" class="win">✅ Amazon.com.br, 8–12 января</td><td data-l="Для двоих">≈ $3.547 · 2 × 89 см · 120 В</td></tr>
         <tr><th>2 × HuBDIC Feelsleep Twin</th><td data-l="Своя температура" class="win">✅ у каждого свой блок и приложение, 18–46 °C</td><td data-l="Греет + охлаждает" class="win">✅ блоки независимы</td><td data-l="В Рио" class="win">✅ Amazon.com.br, 8–12 января</td><td data-l="Для двоих">≈ $2.703 · 2 × 101 см · напряжение не опубликовано</td></tr>
-        <tr><th>2 × IMYHOO CH-100</th><td data-l="Своя температура" class="win">✅ у каждого свой блок</td><td data-l="Греет + охлаждает" class="win">✅ блоки независимы</td><td data-l="В Рио" class="win">✅ Amazon.com.br, 25–29 января</td><td data-l="Для двоих">≈ $913 · 2 × 85 см · 100–240 В · выключается через 10 ч</td></tr>
         <tr><th>Navien All Season Pro (queen, king)</th><td data-l="Своя температура" class="win">✅ две зоны от одного блока</td><td data-l="Греет + охлаждает">❌ режим общий. В COOL+ один может поставить 18 °C, другой до 35 °C. Теплее 35 °C — только в WARM, там минимум 28 °C</td><td data-l="В Рио">❌ на Amazon.com.br нет в наличии</td><td data-l="Для двоих">$1.999 / $2.199 (до 01.01 — $1.500 / $1.650), цены в США</td></tr>
         <tr><th>Eight Sleep Pod 6</th><td data-l="Своя температура" class="win">✅ две зоны</td><td data-l="Греет + охлаждает" class="win">✅ стороны независимы</td><td data-l="В Рио">❌ в Бразилии «Coming soon»</td><td data-l="Для двоих">$2.899–2.999 + подписка</td></tr>
-        <tr><th>Thermacycle</th><td data-l="Своя температура">❌ одна зона на всю кровать</td><td data-l="Греет + охлаждает">❌</td><td data-l="В Рио" class="win">✅ Amazon.com.br</td><td data-l="Для двоих">$926 · не подходит</td></tr>
       </tbody>
     </table>
   </div>
-  <p class="note reveal" style="margin-top:-6px">Ширина: HydroSnooze Twin 89×201 см (сайт производителя), HuBDIC Twin 101×193 см, IMYHOO 85×200 см. Два HuBDIC вместе 202 см, это на 9 см шире матраса king 76″ (193 см). Рейтинги у всех систем с Amazon.com.br средние (2,5–3,6 из 5), отзывов мало.</p>
+  <p class="note reveal" style="margin-top:-6px">Ширина: HydroSnooze Twin 89×201 см (сайт производителя), HuBDIC Twin 101×193 см. Два HuBDIC вместе 202 см, это на 9 см шире матраса king 76″ (193 см). Отзывов мало: у HydroSnooze 3,6 из 5 (42 оценки), у HuBDIC по 1–3 оценки.</p>
 
   <div class="rio-grid">
 
@@ -485,69 +486,8 @@ table.couple tbody th{width:19%;color:var(--text)}
       </div>
     </article>
 
-    <article class="rcard reveal">
-      <div class="gallery" data-gallery="thermacycle">
-        <button class="main-img" type="button" aria-label="Увеличить фото">
-          <img src="img/thermacycle-1.jpg" alt="Thermacycle: блок с пультом и наматрасник" width="900" height="612" loading="lazy">
-          <span class="zoom-hint">🔍 Увеличить</span>
-        </button>
-        <div class="thumbs">
-          <button type="button" aria-pressed="true" data-src="img/thermacycle-1.jpg" data-alt="Thermacycle: блок с пультом и наматрасник"><img src="img/thermacycle-1.jpg" alt="" loading="lazy"></button>
-          <button type="button" aria-pressed="false" data-src="img/thermacycle-2.jpg" data-alt="Thermacycle: бак 800 мл, диапазон 46–118 °F"><img src="img/thermacycle-2.jpg" alt="" loading="lazy"></button>
-        </div>
-        <p class="credit">Фото: Amazon.com.br</p>
-      </div>
-      <div class="r-info">
-        <span class="badge gray">🛏 Одна температура на двоих</span>
-        <h3>Thermacycle</h3>
-        <ul class="keys">
-          <li><span class="ok">✓</span><span><b>Охлаждает и греет:</b> 8–48 °C, по данным продавца. Есть пульт и таймер.</span></li>
-          <li><span class="bad">✕</span><span><b>Зона:</b> одна на всю кровать queen. Подходит, только если обоим комфортна одинаковая температура. Если одному жарко, а другому холодно, не подойдёт.</span></li>
-          <li><span class="mid">~</span><span><b>Рейтинг:</b> 3,5 из 5 (27 оценок). Напряжение в карточке не указано.</span></li>
-        </ul>
-        <div class="price">
-          <div><b>$926</b><span>Queen 152×200 · R$ 5.231,96</span></div>
-        </div>
-        <p class="note" style="margin:0">Продаёт Amazon Global.</p>
-        <div class="buy">
-          <a class="btn" href="https://www.amazon.com.br/dp/B09NW971SR">Открыть на Amazon</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="rcard reveal d1">
-      <div class="gallery" data-gallery="imyhoo">
-        <button class="main-img" type="button" aria-label="Увеличить фото">
-          <img src="img/imyhoo-1.jpg" alt="IMYHOO CH-100: блок с ручкой и сложенный коврик" width="900" height="477" loading="lazy">
-          <span class="zoom-hint">🔍 Увеличить</span>
-        </button>
-        <div class="thumbs">
-          <button type="button" aria-pressed="true" data-src="img/imyhoo-1.jpg" data-alt="IMYHOO CH-100: блок с ручкой и сложенный коврик"><img src="img/imyhoo-1.jpg" alt="" loading="lazy"></button>
-          <button type="button" aria-pressed="false" data-src="img/imyhoo-2.jpg" data-alt="IMYHOO CH-100 в использовании, характеристики"><img src="img/imyhoo-2.jpg" alt="" loading="lazy"></button>
-        </div>
-        <p class="credit">Фото: Amazon.com.br</p>
-      </div>
-      <div class="r-info">
-        <span class="badge gray">💸 Самый дешёвый</span>
-        <h3>IMYHOO CH-100</h3>
-        <ul class="keys">
-          <li><span class="ok">✓</span><span><b>Охлаждает и греет:</b> 12–46 °C на картинке продавца, в описании 18–48 °C, то есть цифры расходятся. Питание 100–240 В.</span></li>
-          <li><span class="mid">~</span><span><b>Зона:</b> одна, коврик 85×200 см на одного. Сделан скорее для кемпинга. <b>Сам выключается через 10 часов.</b></span></li>
-          <li><span class="mid">~</span><span><b>Рейтинг:</b> 3,3 из 5 (21 оценка). Продаёт сторонний продавец HuaYe Tech, не Amazon.</span></li>
-        </ul>
-        <div class="price">
-          <div><b>$457</b><span>1 шт. · R$ 2.579,16</span></div>
-          <div><b>$913</b><span>2 шт. на двоих</span></div>
-        </div>
-        <p class="note" style="margin:0">Доставка бесплатная, 25–29 января.</p>
-        <div class="buy">
-          <a class="btn" href="https://www.amazon.com.br/dp/B0DCNXF9SS">Открыть на Amazon</a>
-        </div>
-      </div>
-    </article>
-
   </div>
-  <p class="note reveal">Цены, наличие и сроки — на Amazon.com.br на 25.12.2026 для доставки в Рио. Налоги на ввоз уже включены в цену. У товаров Amazon Global доставка стоит R$ 8,90 (≈ $1,58), привезут 8–12 января. Доллары — по курсу ЕЦБ на 24.12.2026: 1 R$ = $0,17702. Напряжение в Рио — по данным распределительной компании Light: 60 Гц, 220/127 В.</p>
+  <p class="note reveal">Цены, наличие и сроки — на Amazon.com.br на 25.12.2026 для доставки в Рио. Налоги на ввоз уже включены в цену. У товаров Amazon Global доставка стоит R$ 8,90 (≈ $1,58), привезут 8–12 января. Доллары — по курсу ЕЦБ на 24.12.2026: 1 R$ = $0,17702. Mercado Livre проверить не удалось: сайт блокирует автоматический просмотр (<a href="https://lista.mercadolivre.com.br/resfriamento-aquecimento-cama-agua">поиск там</a>). Напряжение в Рио — по данным распределительной компании Light: 60 Гц, 220/127 В.</p>
 </section>
 
 <!-- ============ VERDICT ============ -->
@@ -559,7 +499,7 @@ table.couple tbody th{width:19%;color:var(--text)}
   <div class="verdict" style="margin-top:20px">
     <div class="v top reveal"><h3>🥇 Eight Sleep Pod 6</h3><p>Лучше всего подходит под ваши главные условия: самый компактный хаб помещается под кровать, у каждого своя сторона, охлаждает сильнее всех и работает при любом напряжении. Он дороже, первый год нужна подписка, и в Бразилии он пока не продаётся.</p></div>
     <div class="v reveal d1"><h3>🥈 Navien OptiSleep</h3><p>Разумная альтернатива, если хочется без подписки и заметно дешевле. Взамен он охлаждает слабее, а его хаб стоит на виду. В Рио его не доставляют.</p></div>
-    <div class="v wide reveal d2"><h3>🛒 Доставка в Рио и своя температура у каждого</h3><p>Двухзонных систем с доставкой в Рио сейчас нет, поэтому рядом кладут два однозонных комплекта под одну общую простыню. Самый надёжный по отзывам вариант — 2 × HydroSnooze Twin ≈ $3.547. У каждого свой блок и пульт, один может греть, пока другой охлаждает. Питание 120 В, а в Рио 127 В, поэтому перед заказом стоит спросить производителя. Дешевле 2 × HuBDIC Twin ≈ $2.703: у них есть приложение, но напряжение не опубликовано и отзывов почти нет. Ещё дешевле 2 × IMYHOO ≈ $913: питание 100–240 В, но это кемпинговая модель, которая выключается через 10 часов. Navien и Eight Sleep с двумя зонами от одного блока в Рио не доставляют.</p></div>
+    <div class="v wide reveal d2"><h3>🛒 Доставка в Рио и своя температура у каждого</h3><p>Двухзонных систем с доставкой в Рио сейчас нет, поэтому рядом кладут два однозонных комплекта под одну общую простыню. Самый надёжный по отзывам вариант — 2 × HydroSnooze Twin ≈ $3.547. У каждого свой блок и пульт, один может греть, пока другой охлаждает. Питание 120 В, а в Рио 127 В, поэтому перед заказом стоит спросить производителя. Дешевле 2 × HuBDIC Twin ≈ $2.703: у них есть приложение, но напряжение не опубликовано и отзывов почти нет. Navien и Eight Sleep с двумя зонами от одного блока в Рио не доставляют.</p></div>
   </div>
 </section>
 
